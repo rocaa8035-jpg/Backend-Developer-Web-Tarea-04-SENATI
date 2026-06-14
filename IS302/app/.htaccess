@@ -1,0 +1,6 @@
+#Activar la re-escritura de las reglas del APACHE (local)
+RewriteEngine on
+
+#Reescribir la regla de las solicitudes (request)
+#redireccionando hacia el archivo index.php
+RewriteRule ^(.*)$ routes.php?ruta=$1 [L,QSA]
